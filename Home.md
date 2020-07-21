@@ -10,4 +10,4 @@
 
 ## 회의록
 
-- [1주차 미팅 - 기획 회의]()
+- [1주차 미팅 - 기획 회의](https://github.com/dnd-mentee-3rd/dnd-mentee-3st-2-jachwirus/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
