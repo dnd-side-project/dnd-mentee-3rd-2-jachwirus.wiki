@@ -1,7 +1,7 @@
 <details>
 <summary>기획서</summary>
 
-- [기획서]
+- [기획서](https://github.com/dnd-mentee-3rd/dnd-mentee-3st-2-jachwirus/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - 화면 기획서
 - 기능 목록
 
