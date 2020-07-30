@@ -37,4 +37,7 @@
 | 김리나 | 프론트엔드 개발 |
 | 김례원 | 프론트엔드 개발 |
 | 안우석 | UI UX 디자인 |
+
 ## 기술 공유 자료
+
+- [우리의 DB는 이렇게 설계되었습니다](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus/wiki/ERD)
