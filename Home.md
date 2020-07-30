@@ -20,7 +20,7 @@
 
 - [1주차 미팅 - 기획 회의](https://github.com/dnd-mentee-3rd/dnd-mentee-3st-2-jachwirus/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2주차 미팅(1) - 진행방향 설정](https://github.com/dnd-mentee-3rd/dnd-mentee-3st-2-jachwirus/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98---1)
-- [2주차 미팅(2) - 디자인 워크샵](https://www.notion.so/D-D-2-Task-2-d3a8dc729b2842a08b184c0b42adef66)
+- [2주차 미팅(2) - 디자인 워크샵](https://www.notion.so/D-D-2-Task-2-d3a8dc729b2842a08b184c0b42adef66){:target="_blank"}
 - 3주차 미팅
 - 4주차 미팅
 - 5주차 미팅
