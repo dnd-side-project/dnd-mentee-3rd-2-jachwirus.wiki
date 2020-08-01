@@ -1,6 +1,6 @@
 # 우리의 DB는 이렇게 설계되었습니다.
 
-![image](https://user-images.githubusercontent.com/39961261/88909461-1b1c7a80-d296-11ea-9a8a-3fde19c379e3.png)
+![image](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus/blob/master/doc/wiki/ERD.png)
 
 ## 부가 설명
 
