@@ -11,8 +11,8 @@
 각자 진행할 사항에 대해
 1. 어떤 기능을 개발하는지
 2. 해당 기능을 위해 필요한 세부적인 사항은 어떤 것이 있는지
-3. 해당 기능이 왜 필요한지
-에 대해 이슈로 관리합니다.
+3. 해당 기능이 왜 필요한지<br>
+에 대해 이슈로 관리합니다.<br>
 이슈 작성법은 기본적으로 사전에 작성된 [issue template](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus/issues/new/choose)을 따릅니다.
 
 # 브랜치 전략
