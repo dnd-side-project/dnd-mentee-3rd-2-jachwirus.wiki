@@ -11,10 +11,11 @@
 
 ## 규칙
 
-- 그라운드 룰
-- git 브랜치 전략
-- git commit 컨벤션
-- 코드 컨벤션
+- [그라운드 룰](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus/wiki/Team-Rules-&-Culture#ground-rule)
+- [일정 & 이슈 관리](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus/wiki/Team-Rules-&-Culture#%EC%9D%BC%EC%A0%95--%EC%9D%B4%EC%8A%88-%EA%B4%80%EB%A6%AC)
+- [git 브랜치 전략](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus/wiki/Team-Rules-&-Culture#%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [git commit 컨벤션](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus/wiki/Team-Rules-&-Culture#git-conventions)
+- [코드 컨벤션](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus/wiki/Team-Rules-&-Culture#code-conventions)
 
 ## 회의록
 
