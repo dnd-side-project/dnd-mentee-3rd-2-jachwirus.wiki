@@ -7,7 +7,7 @@
 
 # 일정 & 이슈 관리
 
-프로젝트 현황을 [zenhub](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus#workspaces)를 활용하여 공유합니다.
+프로젝트 현황을 [zenhub](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus#workspaces)를 활용하여 공유합니다. <br>
 각자 진행할 사항에 대해
 1. 어떤 기능을 개발하는지
 2. 해당 기능을 위해 필요한 세부적인 사항은 어떤 것이 있는지
