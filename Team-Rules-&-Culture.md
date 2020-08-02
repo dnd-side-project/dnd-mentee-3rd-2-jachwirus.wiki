@@ -20,7 +20,7 @@
 우리는 Github Flow 를 활용합니다.
 프로젝트의 규모가 크지 않은 점, 브랜치 구성을 간략하게 함으로써 관리의 용이성을 확보할 수 있는 점을 고려한 선택입니다.
 
-# git_conventions
+# git conventions
 
 1. 마스터에서는 commit 하지 않습니다.
 2. 마스터에서 push 하지 않습니다.
