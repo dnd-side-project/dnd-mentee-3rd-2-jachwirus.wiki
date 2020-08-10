@@ -16,6 +16,7 @@
 
 https://dbdiagram.io/d/5f2297bf7543d301bf5d4925
 
+```
 Table User{
   id int [pk, increment] // auto-increment
   user_id varchar
@@ -61,3 +62,4 @@ Table HashTag{
 Table HotChart{
   document_id int [ref: > Document.id]
 }
+```
