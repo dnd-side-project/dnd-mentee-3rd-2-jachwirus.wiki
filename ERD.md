@@ -1,6 +1,7 @@
 # 우리의 DB는 이렇게 설계되었습니다.
 
-![image](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-2-jachwirus/blob/master/doc/wiki/ERD.png)
+![image](https://user-images.githubusercontent.com/39961261/89990850-ebba3480-dcbd-11ea-8485-cdf62c86384a.png)
+
 
 ## 부가 설명
 
@@ -18,37 +19,39 @@ https://dbdiagram.io/d/5f2297bf7543d301bf5d4925
 
 ```
 Table User{
-  id int [pk, increment] // auto-increment
+  id long [pk, increment] // auto-increment
   user_id varchar
-  password int
+  password varchar
   nickname varchar
+  rank Enum
+  location location
 }
 
 Table Document{
-  id int [pk]
+  id long [pk]
   title varchar
   dataURL varchar
   like int
   dislike int
   thumnailURL varchar
-  last_version int [ref: > DocumentVersion.id]
+  last_version long [ref: > DocumentVersion.id]
   view_count int
   category varchar
 }
 
 Table Comment{
-  id int[pk]
-  document_id int [ref: > Document.id]
-  user_id int [ref: > User.id]
+  id long [pk]
+  document_id long [ref: > Document.id]
+  user_id long [ref: > User.id]
   contents text
   created_at timestamp
   is_modified boolean
 }
 
 Table DocumentVersion {
-  id int[pk]
-  document_id int [ref: > Document.id]
-  contributer int [ref: > User.id]
+  id long [pk]
+  document_id long [ref: > Document.id]
+  contributer long [ref: > User.id]
   flag int
   created_at timestamp
   diff text
@@ -56,10 +59,11 @@ Table DocumentVersion {
 
 Table HashTag{
   name varchar
-  document_id int [ref: > Document.id]
+  document_id long [ref: > Document.id]
 }
 
 Table HotChart{
-  document_id int [ref: > Document.id]
+  document_id long [ref: > Document.id]
 }
+
 ```
