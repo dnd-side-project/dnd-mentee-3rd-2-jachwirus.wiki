@@ -30,11 +30,9 @@ Table User{
 Table Document{
   id long [pk]
   title varchar
-  dataURL varchar
   like int
   dislike int
-  thumnailURL varchar
-  last_version long [ref: > DocumentVersion.id]
+  last_version_id long [ref: > DocumentVersion.id]
   view_count int
   category varchar
 }
@@ -51,15 +49,23 @@ Table Comment{
 Table DocumentVersion {
   id long [pk]
   document_id long [ref: > Document.id]
-  contributer long [ref: > User.id]
+  dataURL varchar
+  thumnailURL varchar
+  contributer_id long [ref: > User.id]
   flag int
   created_at timestamp
   diff text
 }
 
-Table HashTag{
-  name varchar
+Table DocumentHashTag {
+  id long[pk]
   document_id long [ref: > Document.id]
+  hashtag_id long [ref: > HashTag.id]
+}
+
+Table HashTag{
+  id long[pk]
+  name varchar // index
 }
 
 Table HotChart{
