@@ -1,6 +1,6 @@
 # 우리의 DB는 이렇게 설계되었습니다.
 
-![image](https://user-images.githubusercontent.com/39961261/89990850-ebba3480-dcbd-11ea-8485-cdf62c86384a.png)
+![](https://i.imgur.com/dMHUWm7.png)
 
 
 ## 부가 설명
